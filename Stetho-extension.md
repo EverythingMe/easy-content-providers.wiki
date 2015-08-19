@@ -1,4 +1,4 @@
-It is possible to present all providers data in Chrome Dev Tool by extending the Stetho library.
+Leveraging Stetho's ability to inspect SQLite databases, you can visualize, explore and modify all provider data.
 
 ```
 dependencies {

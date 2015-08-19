@@ -1,11 +1,10 @@
 It is possible to present all providers data in Chrome Dev Tool by extending Stetho library.
 
-### Dependency
 ```
-compile 'me.everything:providers-stetho:1.0.1' 
+dependencies {
+    compile 'me.everything:providers-stetho:1.0.1' 
+}
 ```
-
-### Setup
 
 Setup in default mode + this extension with all Android built-in providers
 ``` java

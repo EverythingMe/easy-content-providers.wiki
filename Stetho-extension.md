@@ -1,4 +1,4 @@
-It is possible to present all providers data in Chrome Dev Tool by extending Stetho library.
+It is possible to present all providers data in Chrome Dev Tool by extending the Stetho library.
 
 ```
 dependencies {

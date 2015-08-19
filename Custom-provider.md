@@ -1,4 +1,4 @@
-You can create your own model, based on your own content provider. Use annotations to map your table schema to your model. This will give you the same power of simplicity as for android providers. In fact, android providers has the same technics.
+You can create your own model, based on your own content provider. Use annotations to map your table schema to your model. This will give you the same power of simplicity as do android content providers. In fact, android content providers are implemented in the same way.
 
 ```
 dependencies {

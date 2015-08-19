@@ -1,14 +1,11 @@
 ## Libraries
 
-**Android providers**<br />
-Simple API for all Android built-in providers. Get, Update, Delete, Insert.<br />
-[Click here for usage docs](https://github.com/EverythingMe/easy-content-providers/wiki/Android-providers).
+**[Android providers](https://github.com/EverythingMe/easy-content-providers/wiki/Android-providers)**<br />
+Simple API for all Android built-in providers. Get, Update, Delete, Insert.
 
-**Custom Model and Provider**<br />
-Simple ORM annotations for your own model and provider.<br />
-[Click here for usage docs](https://github.com/EverythingMe/easy-content-providers/wiki/Custom-provider).
+**[Custom Model and Provider](https://github.com/EverythingMe/easy-content-providers/wiki/Custom-provider)**<br />
+Simple ORM annotations for your own model and provider.
 
 
-**Stetho Extension**<br>
+**[Stetho Extension](https://github.com/EverythingMe/easy-content-providers/wiki/Stetho-extension)**<br>
 [Stetho](https://github.com/facebook/stetho) extension library to view all content providers data in Chrome Developer Tool.
-[Click here for usage docs]()
